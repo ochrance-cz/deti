@@ -4,11 +4,10 @@ title: Vyhláška o školním stravování se mění překotně a na úkor dět�
 date: '2026-12-02'
 perex: "Názor vlády na podobu vyhlášky o školním stravování se v posledních
   týdnech rychle vyvíjí. Od rušení závazného spotřebního koše po sice závazná,
-  ale velmi obecná pravidla, kterými stát přenáší odpovědnost výhradně na školní
-  jídelny. Podle důvodové zprávy by měla vyhláška přinést zjednodušení a zásadní
-  omezení dosavadní regulace v oblasti výživových norem. Dětský ombudsman se
-  však obává, že tím děti přijdou o záruku zdravého jídla ve školních jídelnách.
-  "
+  ale velmi obecná pravidla, kterými stát přenáší odpovědnost na školní jídelny.
+  Podle důvodové zprávy by měla vyhláška přinést zjednodušení a zásadní omezení
+  dosavadní regulace v oblasti výživových norem. Dětský ombudsman se však obává,
+  že tím děti přijdou o záruku zdravého jídla ve školních jídelnách. "
 attachments: []
 draft: false
 noIndex: false
