@@ -25,23 +25,12 @@ Vyhláška v navrhovaném znění navíc nestanovuje výživové normy podle v�
 
 Dětský ombudsman se k novele vyhlášky o školním stravování vyjádřil již [v první polovině listopadu](https://deti.ochrance.cz/tz/zdrave-jidlo-ve-skolnich-jidelnach-prestava-byt-prioritou-detsky-ombudsman-martin-benes-se-obava-zmen-ve-vyhlasce-o-skolnim-stravovani-a-obraci-se-na-vladu/), kdy se v médiích začaly objevovat první informace o chystaných změnách. Před několika dny situace kolem novely doznala změny a objevily se nové zprávy, o tom, jak by měla vyhláška o školním stravování vypadat. Ani s těmito změnami však dětský ombudsman nesouhlasí.
 
-[Podle Zdravotnického deníku má výhrady k návrhu vyhlášky i Legislativní rada vlády, která k němu zaujme nedoporučující stanovisko](https://www.zdravotnickydenik.cz/2026/11/nova-pravidla-pro-skolni-jidelny-narazila/).
-
-<br />
+[Podle Zdravotnického deníku má výhrady k návrhu vyhlášky i komise legislativní rady vlády, která k němu zaujme nedoporučující stanovisko](https://www.zdravotnickydenik.cz/2026/11/nova-pravidla-pro-skolni-jidelny-narazila/).
 
 **Přílohy**
-
-<br />
 
 [Zdravé jídlo ve školních jídelnách přestává být prioritou? Dětský ombudsman Martin Beneš se obává změn ve vyhlášce o školním stravování a obrací se na vládu (tisková zpráva z 11. 11. 2026)](https://deti.ochrance.cz/tz/zdrave-jidlo-ve-skolnich-jidelnach-prestava-byt-prioritou-detsky-ombudsman-martin-benes-se-obava-zmen-ve-vyhlasce-o-skolnim-stravovani-a-obraci-se-na-vladu/)
 
  
 
-<br />
-
 [Aktuální proces legislativní proces, návrh novely vyhlášky o školním stravování, důvodová zpráva a další související dokumenty](https://e-legislativa.gov.cz/navrh/251836/legislativni-proces)
-
-<br />
-
-<br />
-
