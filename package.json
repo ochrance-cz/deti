@@ -29,7 +29,7 @@
   "homepage": "https://github.com/ochrance-cz/deti#readme",
   "dependencies": {
     "@astrojs/rss": "^4.0.7",
-    "@nuasite/components": "0.63.1",
+    "@nuasite/components": "0.72.5",
     "pagefind": "^1.4.0",
     "rehype-raw": "^7.0.0",
     "rehype-stringify": "^10.0.1",
@@ -42,9 +42,9 @@
     "vfile": "^6.0.3"
   },
   "devDependencies": {
-    "@nuasite/cms-sidecar": "0.63.1",
-    "@nuasite/collections-admin": "0.63.1",
-    "@nuasite/nua": "0.63.1",
+    "@nuasite/cms-sidecar": "0.72.5",
+    "@nuasite/collections-admin": "0.72.5",
+    "@nuasite/nua": "0.72.5",
     "react": "19.2.1",
     "react-dom": "19.2.1"
   },
