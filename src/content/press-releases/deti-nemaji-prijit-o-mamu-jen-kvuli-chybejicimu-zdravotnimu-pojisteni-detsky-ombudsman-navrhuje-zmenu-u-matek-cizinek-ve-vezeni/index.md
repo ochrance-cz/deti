@@ -19,7 +19,7 @@ Právě zdravotní pojištění ale může být překážkou, zejména u dětí 
 
 Dětský ombudsman proto navrhuje připomínku k zákonu, aby veřejné zdravotní pojištění automaticky zahrnovalo také děti, které mají ve věznici u sebe matky ve vazbě nebo ve výkonu trestu. Pojistné by za ně platil stát, stejně jako za děti, které byly svěřeny do péče jiné osoby nebo umístěny do zařízení.
 
-Jde sice jen o jednotky případů ročně, pro každé takové malé dítě je ale možnost zůstat s matkou zásadní. Navrhovaná změna by proto pomohla chránit vztah dítěte s matkou a zároveň předešla potřebě zajišťovat náhradní péči jen kvůli chybějícímu zdravotnímu pojištění.
+Jde sice jen o jednotky případů ročně, pro každé takové malé dítě je ale možnost zůstat s matkou zásadní. Navrhovaná změna by proto pomohla chránit vztah dítěte s matkou a zároveň předešla potřebě zajišťovat náhradní péči jen kvůli chybějícímu zdravotnímu pojištění. 
 
 [Připomínka dětského ombudsmana](https://odok.gov.cz/portal/veklep/material/pripominky/ALBSDZ9HY3N2/)
 
