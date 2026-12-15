@@ -30,6 +30,6 @@ links:
   - title: O provozu Kanceláře dětského ombudsmana
     link: https://www.ochrance.cz/o-nas/#:~:text=Provoz%20Kancel%C3%A1%C5%99e
 ---
-Jeho hlavním úkolem je kontrolovat činnost úřadů a prošetřovat, zda postupují správně a včas — typicky v situacích, kdy OSPOD naslouchá dítěti, soudní řízení se protahuje, škola neřeší šikanu, úřad špatně spočítá sirotčí důchod nebo selže dětský domov či výchovné zařízení. Preventivně navštěvuje a kontroluje místa, kde jsou lidé (zejména děti) omezeni na svobodě nebo odkázáni na péči institucí — dětské domovy, výchovné ústavy, psychiatrické léčebny, věznice pro mladistvé či policejní cely.
+Jeho hlavním úkolem je kontrolovat činnost úřadů a prošetřovat, zda postupují správně a včas — typicky v situacích, kdy OSPOD nenaslouchá dítěti, soudní řízení se protahuje, škola neřeší šikanu, úřad špatně spočítá sirotčí důchod nebo selže dětský domov či výchovné zařízení. Preventivně navštěvuje a kontroluje místa, kde jsou lidé (zejména děti) omezeni na svobodě nebo odkázáni na péči institucí — dětské domovy, výchovné ústavy, psychiatrické léčebny, věznice pro mladistvé či policejní cely.
 
 Přispívá také k ochraně před diskriminací, systematicky monitoruje práva osob se zdravotním postižením a nucené návraty lidí, kteří pobývali na území ČR neoprávněně. Naopak nemůže měnit rozhodnutí soudů, zasahovat do vyšetřování Policie ČR ani řešit soukromé spory mezi lidmi.
